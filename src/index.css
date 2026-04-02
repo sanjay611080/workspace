@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  /* This maps the HEX codes from the assignment to Tailwind classes */
+  --color-primary: #4f46e5;   /* [cite: 16] */
+  --color-secondary: #1e1b4b; /* [cite: 16] */
+  
+  /* You can also define custom fonts here if needed */
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+}
